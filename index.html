@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="feedback-card">
+
+        <h1>Feedback Card</h1>
+        <p class="subtitle">We value your feedback!</p>
+
+        <h3>Rate your experience</h3>
+
+        <div class="stars">
+            <button class="star" data-value="1">★</button>
+            <button class="star" data-value="2">★</button>
+            <button class="star" data-value="3">★</button>
+            <button class="star" data-value="4">★</button>
+            <button class="star" data-value="5">★</button>
+        </div>
+
+        <p id="rating-text">Select your rating</p>
+
+        <textarea
+            id="feedback"
+            placeholder="Write your feedback here..."
+        ></textarea>
+
+        <button id="submit-btn">Submit Feedback</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
